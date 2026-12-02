@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:58:17.129Z",
+  "generatedAt": "2026-12-02T21:59:00.633Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -265,7 +265,7 @@
       "title": "Congressional committee assignments",
       "exportDir": "congress/committees",
       "rows": 3915,
-      "lastIngestedAt": "2026-12-01T23:03:02.022Z",
+      "lastIngestedAt": "2026-12-02T21:58:59.934Z",
       "stale": false,
       "snapshots": [
         {
@@ -675,7 +675,7 @@
         "committee-assignments"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-01T23:03:01.870Z",
+      "lastSyncAt": "2026-12-02T21:58:59.583Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {}
