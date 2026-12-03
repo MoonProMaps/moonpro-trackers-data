@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:58:55.353Z",
+  "generatedAt": "2026-12-03T22:00:47.327Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -378,8 +378,8 @@
     "bills": {
       "title": "Federal legislation",
       "exportDir": "congress/bills",
-      "rows": 20268,
-      "lastIngestedAt": "2026-12-02T22:04:13.263Z",
+      "rows": 20297,
+      "lastIngestedAt": "2026-12-03T21:59:44.760Z",
       "stale": false,
       "snapshots": [
         {
@@ -392,7 +392,7 @@
         },
         {
           "file": "snapshot-2023.json.gz",
-          "rows": 243
+          "rows": 244
         },
         {
           "file": "snapshot-2024.json.gz",
@@ -400,15 +400,15 @@
         },
         {
           "file": "snapshot-2025.json.gz",
-          "rows": 10644
+          "rows": 10641
         },
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 8862
+          "rows": 8893
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 20268
+          "rows": 20297
         }
       ],
       "feed": "congress/bills/feed.xml",
@@ -829,18 +829,18 @@
         "bills"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-02T22:04:13.261Z",
+      "lastSyncAt": "2026-12-03T21:59:44.758Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "billstatus.119.hconres.lastModified": "2026-11-21T00:43:00.000Z",
-        "billstatus.119.hjres.lastModified": "2026-12-02T12:17:00.000Z",
-        "billstatus.119.hr.lastModified": "2026-12-02T20:37:00.000Z",
-        "billstatus.119.hres.lastModified": "2026-12-02T20:37:00.000Z",
-        "billstatus.119.s.lastModified": "2026-12-02T20:19:00.000Z",
+        "billstatus.119.hconres.lastModified": "2026-12-03T20:53:00.000Z",
+        "billstatus.119.hjres.lastModified": "2026-12-03T20:53:00.000Z",
+        "billstatus.119.hr.lastModified": "2026-12-03T20:57:00.000Z",
+        "billstatus.119.hres.lastModified": "2026-12-03T20:55:00.000Z",
+        "billstatus.119.s.lastModified": "2026-12-03T20:58:00.000Z",
         "billstatus.119.sconres.lastModified": "2026-11-17T12:16:00.000Z",
-        "billstatus.119.sjres.lastModified": "2026-12-02T12:29:00.000Z",
-        "billstatus.119.sres.lastModified": "2026-12-02T20:18:00.000Z"
+        "billstatus.119.sjres.lastModified": "2026-12-03T20:55:00.000Z",
+        "billstatus.119.sres.lastModified": "2026-12-03T16:31:00.000Z"
       }
     },
     "fec": {
