@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:31:12.479Z",
+  "generatedAt": "2026-12-04T21:02:00.045Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -596,7 +596,7 @@
         "thirteenf-holdings"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-04T11:06:31.303Z",
+      "lastSyncAt": "2026-12-04T21:00:11.790Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
