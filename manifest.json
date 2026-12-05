@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:38:34.381Z",
+  "generatedAt": "2026-12-05T13:39:46.781Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -378,8 +378,8 @@
     "bills": {
       "title": "Federal legislation",
       "exportDir": "congress/bills",
-      "rows": 20356,
-      "lastIngestedAt": "2026-12-05T04:02:20.936Z",
+      "rows": 20371,
+      "lastIngestedAt": "2026-12-05T13:39:15.046Z",
       "stale": false,
       "snapshots": [
         {
@@ -404,11 +404,11 @@
         },
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 8952
+          "rows": 8967
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 20356
+          "rows": 20371
         }
       ],
       "feed": "congress/bills/feed.xml",
@@ -829,17 +829,17 @@
         "bills"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-05T04:02:20.934Z",
+      "lastSyncAt": "2026-12-05T13:39:15.044Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "billstatus.119.hconres.lastModified": "2026-12-03T20:53:00.000Z",
-        "billstatus.119.hjres.lastModified": "2026-12-04T17:12:00.000Z",
-        "billstatus.119.hr.lastModified": "2026-12-05T00:21:00.000Z",
-        "billstatus.119.hres.lastModified": "2026-12-04T17:09:00.000Z",
-        "billstatus.119.s.lastModified": "2026-12-05T00:14:00.000Z",
+        "billstatus.119.hconres.lastModified": "2026-12-05T12:14:00.000Z",
+        "billstatus.119.hjres.lastModified": "2026-12-05T12:22:00.000Z",
+        "billstatus.119.hr.lastModified": "2026-12-05T12:22:00.000Z",
+        "billstatus.119.hres.lastModified": "2026-12-05T12:22:00.000Z",
+        "billstatus.119.s.lastModified": "2026-12-05T08:17:00.000Z",
         "billstatus.119.sconres.lastModified": "2026-11-17T12:16:00.000Z",
-        "billstatus.119.sjres.lastModified": "2026-12-04T17:12:00.000Z",
+        "billstatus.119.sjres.lastModified": "2026-12-05T08:17:00.000Z",
         "billstatus.119.sres.lastModified": "2026-12-04T20:26:00.000Z"
       }
     },
