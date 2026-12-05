@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:06:54.267Z",
+  "generatedAt": "2026-12-05T22:08:03.138Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -379,7 +379,7 @@
       "title": "Federal legislation",
       "exportDir": "congress/bills",
       "rows": 20371,
-      "lastIngestedAt": "2026-12-05T13:39:15.046Z",
+      "lastIngestedAt": "2026-12-05T22:07:44.243Z",
       "stale": false,
       "snapshots": [
         {
@@ -829,15 +829,15 @@
         "bills"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-05T13:39:15.044Z",
+      "lastSyncAt": "2026-12-05T22:07:44.237Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
         "billstatus.119.hconres.lastModified": "2026-12-05T12:14:00.000Z",
         "billstatus.119.hjres.lastModified": "2026-12-05T12:22:00.000Z",
-        "billstatus.119.hr.lastModified": "2026-12-05T12:22:00.000Z",
-        "billstatus.119.hres.lastModified": "2026-12-05T12:22:00.000Z",
-        "billstatus.119.s.lastModified": "2026-12-05T08:17:00.000Z",
+        "billstatus.119.hr.lastModified": "2026-12-05T21:30:00.000Z",
+        "billstatus.119.hres.lastModified": "2026-12-05T21:13:00.000Z",
+        "billstatus.119.s.lastModified": "2026-12-05T21:37:00.000Z",
         "billstatus.119.sconres.lastModified": "2026-11-17T12:16:00.000Z",
         "billstatus.119.sjres.lastModified": "2026-12-05T08:17:00.000Z",
         "billstatus.119.sres.lastModified": "2026-12-04T20:26:00.000Z"
