@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:29:09.019Z",
+  "generatedAt": "2026-12-08T05:30:00.745Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -459,8 +459,8 @@
     "congress-hearings": {
       "title": "Congressional hearing transcripts",
       "exportDir": "congress/hearings",
-      "rows": 1150,
-      "lastIngestedAt": "2026-12-05T13:37:02.363Z",
+      "rows": 1153,
+      "lastIngestedAt": "2026-12-08T05:29:59.253Z",
       "stale": false,
       "snapshots": [
         {
@@ -473,11 +473,11 @@
         },
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 305
+          "rows": 308
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 1150
+          "rows": 1153
         }
       ],
       "feed": "congress/hearings/feed.xml",
@@ -861,12 +861,12 @@
         "congress-hearings"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-07T15:55:38.996Z",
+      "lastSyncAt": "2026-12-08T05:29:59.066Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
         "sitemap.2025.lastmod": "2026-12-03T14:55:00.075Z",
-        "sitemap.2026.lastmod": "2026-12-05T12:35:02.275Z"
+        "sitemap.2026.lastmod": "2026-12-07T21:03:08.932Z"
       }
     },
     "federalreserve": {
