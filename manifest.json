@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:00:52.058Z",
+  "generatedAt": "2026-12-08T05:15:14.713Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -33,7 +33,7 @@
       "exportDir": "insider/transactions",
       "rows": 114483,
       "lastIngestedAt": "2026-12-05T03:43:32.313Z",
-      "stale": false,
+      "stale": true,
       "snapshots": [
         {
           "file": "snapshot-2006.json.gz",
@@ -596,7 +596,7 @@
         "thirteenf-holdings"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-07T15:44:38.395Z",
+      "lastSyncAt": "2026-12-08T05:11:38.674Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
