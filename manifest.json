@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:45:35.416Z",
+  "generatedAt": "2026-12-14T14:56:19.911Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -122,8 +122,8 @@
     "gov-contracts": {
       "title": "Government contract awards",
       "exportDir": "contracts/awards",
-      "rows": 25506,
-      "lastIngestedAt": "2026-12-14T00:12:36.852Z",
+      "rows": 25522,
+      "lastIngestedAt": "2026-12-14T14:46:40.139Z",
       "stale": false,
       "snapshots": [
         {
@@ -200,7 +200,7 @@
         },
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 24325
+          "rows": 24341
         },
         {
           "file": "snapshot-2027.json.gz",
@@ -208,7 +208,7 @@
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 25506
+          "rows": 25522
         }
       ],
       "feed": "contracts/awards/feed.xml",
@@ -641,7 +641,7 @@
         "gov-grants"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-14T00:12:36.851Z",
+      "lastSyncAt": "2026-12-14T14:46:40.137Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
