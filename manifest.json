@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:05:15.627Z",
+  "generatedAt": "2026-12-15T13:06:00.301Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -421,7 +421,7 @@
       "title": "FEC candidate totals",
       "exportDir": "fec/candidates",
       "rows": 4396,
-      "lastIngestedAt": "2026-12-14T14:43:11.450Z",
+      "lastIngestedAt": "2026-12-15T13:05:58.604Z",
       "stale": false,
       "snapshots": [
         {
@@ -849,11 +849,11 @@
         "fec-contributions"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-14T14:43:11.449Z",
+      "lastSyncAt": "2026-12-15T13:05:58.602Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "fec.2026.lastFetchedAt": "2026-12-14T14:43:11.450Z"
+        "fec.2026.lastFetchedAt": "2026-12-15T13:05:58.604Z"
       }
     },
     "govinfo-hearings": {
