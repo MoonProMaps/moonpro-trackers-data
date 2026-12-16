@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:13:34.737Z",
+  "generatedAt": "2026-12-16T07:07:53.581Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -31,8 +31,8 @@
     "insider-transactions": {
       "title": "Insider transactions",
       "exportDir": "insider/transactions",
-      "rows": 116650,
-      "lastIngestedAt": "2026-12-15T12:51:46.474Z",
+      "rows": 118587,
+      "lastIngestedAt": "2026-12-16T07:06:06.286Z",
       "stale": false,
       "snapshots": [
         {
@@ -53,11 +53,11 @@
         },
         {
           "file": "snapshot-2017.json.gz",
-          "rows": 2
+          "rows": 3
         },
         {
           "file": "snapshot-2018.json.gz",
-          "rows": 5
+          "rows": 6
         },
         {
           "file": "snapshot-2019.json.gz",
@@ -69,27 +69,27 @@
         },
         {
           "file": "snapshot-2021.json.gz",
-          "rows": 7
+          "rows": 8
         },
         {
           "file": "snapshot-2022.json.gz",
-          "rows": 28
+          "rows": 29
         },
         {
           "file": "snapshot-2023.json.gz",
-          "rows": 51
+          "rows": 52
         },
         {
           "file": "snapshot-2024.json.gz",
-          "rows": 91
+          "rows": 93
         },
         {
           "file": "snapshot-2025.json.gz",
-          "rows": 334
+          "rows": 355
         },
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 116111
+          "rows": 118020
         },
         {
           "file": "snapshot-2027.json.gz",
@@ -97,7 +97,7 @@
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 116650
+          "rows": 118587
         }
       ],
       "feed": "insider/transactions/feed.xml",
@@ -596,11 +596,11 @@
         "thirteenf-holdings"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-15T12:49:05.405Z",
+      "lastSyncAt": "2026-12-16T07:03:24.660Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "daily-index.lastCompletedDay": "2026-12-14"
+        "daily-index.lastCompletedDay": "2026-12-15"
       }
     },
     "edgar-bulk": {
