@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T07:07:53.581Z",
+  "generatedAt": "2026-12-16T07:08:49.947Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
       "title": "Congressional trades",
       "exportDir": "congress/trades",
-      "rows": 1536,
-      "lastIngestedAt": "2026-12-15T12:55:18.440Z",
+      "rows": 1538,
+      "lastIngestedAt": "2026-12-16T07:08:49.567Z",
       "stale": false,
       "snapshots": [
         {
@@ -15,11 +15,11 @@
         },
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 1505
+          "rows": 1507
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 1536
+          "rows": 1538
         }
       ],
       "feed": "congress/trades/feed.xml",
@@ -616,11 +616,11 @@
         "congress-trades"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-15T12:54:19.202Z",
+      "lastSyncAt": "2026-12-16T07:08:44.978Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "efd.lastFiledDate": "2026-12-09"
+        "efd.lastFiledDate": "2026-12-15"
       }
     },
     "house-clerk": {
