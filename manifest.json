@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:19:04.397Z",
+  "generatedAt": "2026-12-16T07:19:58.232Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -264,17 +264,17 @@
     "committee-assignments": {
       "title": "Congressional committee assignments",
       "exportDir": "congress/committees",
-      "rows": 3915,
-      "lastIngestedAt": "2026-12-15T13:05:14.980Z",
+      "rows": 3898,
+      "lastIngestedAt": "2026-12-16T07:19:57.410Z",
       "stale": false,
       "snapshots": [
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 3915
+          "rows": 3898
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 3915
+          "rows": 3898
         }
       ],
       "feed": "congress/committees/feed.xml",
@@ -675,7 +675,7 @@
         "committee-assignments"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-15T13:05:14.776Z",
+      "lastSyncAt": "2026-12-16T07:19:57.136Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {}
