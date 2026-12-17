@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:34:34.001Z",
+  "generatedAt": "2026-12-17T01:35:25.447Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -321,17 +321,17 @@
     "fda-approvals": {
       "title": "FDA drug application events",
       "exportDir": "fda/approvals",
-      "rows": 1776,
-      "lastIngestedAt": "2026-12-16T19:05:53.778Z",
+      "rows": 1784,
+      "lastIngestedAt": "2026-12-17T01:35:24.473Z",
       "stale": false,
       "snapshots": [
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 1776
+          "rows": 1784
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 1776
+          "rows": 1784
         }
       ],
       "feed": "fda/approvals/feed.xml",
@@ -707,11 +707,11 @@
         "fda-approvals"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-16T19:05:53.772Z",
+      "lastSyncAt": "2026-12-17T01:35:24.467Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "openfda.lastStatusDate": "2026-12-11"
+        "openfda.lastStatusDate": "2026-12-14"
       }
     },
     "cftc": {
