@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:21:36.324Z",
+  "generatedAt": "2026-12-17T22:22:28.066Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -246,13 +246,13 @@
     "short-volume": {
       "title": "Short-sale volume",
       "exportDir": "short-volume/daily",
-      "rows": 998061,
-      "lastIngestedAt": "2026-12-17T01:36:16.557Z",
+      "rows": 1010378,
+      "lastIngestedAt": "2026-12-17T22:22:27.161Z",
       "stale": false,
       "snapshots": [
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 998061
+          "rows": 1010378
         }
       ],
       "feed": "short-volume/daily/feed.xml",
@@ -663,11 +663,11 @@
         "short-volume"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-17T16:50:18.578Z",
+      "lastSyncAt": "2026-12-17T22:22:26.870Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "shortvol.CNMS.lastDay": "2026-12-16"
+        "shortvol.CNMS.lastDay": "2026-12-17"
       }
     },
     "congress-legislators": {
