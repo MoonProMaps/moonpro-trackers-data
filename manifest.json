@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:44:10.762Z",
+  "generatedAt": "2026-12-17T01:45:03.225Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -849,7 +849,7 @@
         "fec-contributions"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-16T19:09:46.423Z",
+      "lastSyncAt": "2026-12-17T01:45:02.824Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
