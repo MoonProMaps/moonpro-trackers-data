@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:50:19.386Z",
+  "generatedAt": "2026-12-17T16:51:23.240Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -356,17 +356,17 @@
     "wiki-pageviews": {
       "title": "Wikipedia pageviews",
       "exportDir": "wiki/pageviews",
-      "rows": 6731,
-      "lastIngestedAt": "2026-12-17T08:47:09.517Z",
+      "rows": 6734,
+      "lastIngestedAt": "2026-12-17T16:51:22.652Z",
       "stale": false,
       "snapshots": [
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 6731
+          "rows": 6734
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 6731
+          "rows": 6734
         }
       ],
       "feed": "wiki/pageviews/feed.xml",
@@ -729,7 +729,7 @@
         "wiki-pageviews"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-17T08:47:09.516Z",
+      "lastSyncAt": "2026-12-17T16:51:22.650Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
@@ -780,7 +780,7 @@
         "pageviews.en.wikipedia.Mastercard.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.McDonald's.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.Medtronic.lastDay": "2026-12-16",
-        "pageviews.en.wikipedia.Merck_&_Co..lastDay": "2026-12-15",
+        "pageviews.en.wikipedia.Merck_&_Co..lastDay": "2026-12-16",
         "pageviews.en.wikipedia.MetLife.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.Meta_Platforms.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.Micron_Technology.lastDay": "2026-12-16",
@@ -810,7 +810,7 @@
         "pageviews.en.wikipedia.Target_Corporation.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.Texas_Instruments.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.The_Coca-Cola_Company.lastDay": "2026-12-16",
-        "pageviews.en.wikipedia.The_Home_Depot.lastDay": "2026-12-15",
+        "pageviews.en.wikipedia.The_Home_Depot.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.The_Walt_Disney_Company.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.Thermo_Fisher_Scientific.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.Uber.lastDay": "2026-12-16",
@@ -819,7 +819,7 @@
         "pageviews.en.wikipedia.Verizon_Communications.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.Vertex_Pharmaceuticals.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.Visa_Inc..lastDay": "2026-12-16",
-        "pageviews.en.wikipedia.Walmart.lastDay": "2026-12-15",
+        "pageviews.en.wikipedia.Walmart.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.Wells_Fargo.lastDay": "2026-12-16",
         "pageviews.en.wikipedia.eBay.lastDay": "2026-12-16"
       }
