@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:34:53.555Z",
+  "generatedAt": "2026-12-18T16:36:04.299Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -861,11 +861,11 @@
         "congress-hearings"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-18T08:46:20.688Z",
+      "lastSyncAt": "2026-12-18T16:36:03.498Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "sitemap.2025.lastmod": "2026-12-18T02:40:06.379Z",
+        "sitemap.2025.lastmod": "2026-12-18T14:48:00.078Z",
         "sitemap.2026.lastmod": "2026-12-17T17:05:00.199Z"
       }
     },
