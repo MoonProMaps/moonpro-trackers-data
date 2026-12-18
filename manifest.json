@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:46:34.810Z",
+  "generatedAt": "2026-12-18T20:47:29.703Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -729,7 +729,7 @@
         "wiki-pageviews"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-18T16:31:21.628Z",
+      "lastSyncAt": "2026-12-18T20:47:29.260Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
