@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:33:36.633Z",
+  "generatedAt": "2026-12-18T16:34:53.555Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -299,17 +299,17 @@
     "clinical-trials": {
       "title": "Clinical trial registrations",
       "exportDir": "clinical-trials/studies",
-      "rows": 62467,
-      "lastIngestedAt": "2026-12-18T08:45:06.894Z",
+      "rows": 62919,
+      "lastIngestedAt": "2026-12-18T16:34:43.528Z",
       "stale": false,
       "snapshots": [
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 62467
+          "rows": 62919
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 62467
+          "rows": 62919
         }
       ],
       "feed": "clinical-trials/studies/feed.xml",
@@ -695,11 +695,11 @@
         "clinical-trials"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-18T08:45:06.893Z",
+      "lastSyncAt": "2026-12-18T16:34:43.526Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "clinicaltrials.lastUpdatePosted": "2026-12-17"
+        "clinicaltrials.lastUpdatePosted": "2026-12-18"
       }
     },
     "openfda": {
