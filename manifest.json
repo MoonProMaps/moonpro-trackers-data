@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:36:30.669Z",
+  "generatedAt": "2026-12-18T01:37:22.346Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -25,7 +25,7 @@
       "feed": "congress/trades/feed.xml",
       "entityFeeds": {
         "byTicker": 200,
-        "byMember": 51
+        "byMember": 49
       }
     },
     "insider-transactions": {
@@ -336,7 +336,7 @@
       ],
       "feed": "fda/approvals/feed.xml",
       "entityFeeds": {
-        "byTicker": 18,
+        "byTicker": 17,
         "byMember": 0
       }
     },
@@ -596,7 +596,7 @@
         "thirteenf-holdings"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-17T22:16:05.697Z",
+      "lastSyncAt": "2026-12-18T01:33:44.913Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
