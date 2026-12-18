@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:36:04.299Z",
+  "generatedAt": "2026-12-18T16:39:20.624Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -123,7 +123,7 @@
       "title": "Government contract awards",
       "exportDir": "contracts/awards",
       "rows": 28310,
-      "lastIngestedAt": "2026-12-18T08:47:26.336Z",
+      "lastIngestedAt": "2026-12-18T16:37:09.692Z",
       "stale": false,
       "snapshots": [
         {
@@ -641,7 +641,7 @@
         "gov-grants"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-18T08:47:26.334Z",
+      "lastSyncAt": "2026-12-18T16:37:09.690Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
