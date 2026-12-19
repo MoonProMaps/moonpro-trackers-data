@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:28:15.729Z",
+  "generatedAt": "2026-12-19T14:29:29.309Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -356,17 +356,17 @@
     "wiki-pageviews": {
       "title": "Wikipedia pageviews",
       "exportDir": "wiki/pageviews",
-      "rows": 6769,
-      "lastIngestedAt": "2026-12-19T08:15:16.016Z",
+      "rows": 6771,
+      "lastIngestedAt": "2026-12-19T14:29:28.785Z",
       "stale": false,
       "snapshots": [
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 6769
+          "rows": 6771
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 6769
+          "rows": 6771
         }
       ],
       "feed": "wiki/pageviews/feed.xml",
@@ -729,12 +729,12 @@
         "wiki-pageviews"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-19T08:15:16.014Z",
+      "lastSyncAt": "2026-12-19T14:29:28.783Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
         "pageviews.en.wikipedia.AT&T.lastDay": "2026-12-18",
-        "pageviews.en.wikipedia.AbbVie.lastDay": "2026-12-17",
+        "pageviews.en.wikipedia.AbbVie.lastDay": "2026-12-18",
         "pageviews.en.wikipedia.Abbott_Laboratories.lastDay": "2026-12-18",
         "pageviews.en.wikipedia.Adobe_Inc..lastDay": "2026-12-18",
         "pageviews.en.wikipedia.Advanced_Micro_Devices.lastDay": "2026-12-18",
@@ -773,7 +773,7 @@
         "pageviews.en.wikipedia.Honeywell.lastDay": "2026-12-18",
         "pageviews.en.wikipedia.IBM.lastDay": "2026-12-18",
         "pageviews.en.wikipedia.Intel.lastDay": "2026-12-18",
-        "pageviews.en.wikipedia.Intuitive_Surgical.lastDay": "2026-12-17",
+        "pageviews.en.wikipedia.Intuitive_Surgical.lastDay": "2026-12-18",
         "pageviews.en.wikipedia.JPMorgan_Chase.lastDay": "2026-12-18",
         "pageviews.en.wikipedia.Johnson_&_Johnson.lastDay": "2026-12-18",
         "pageviews.en.wikipedia.Lockheed_Martin.lastDay": "2026-12-18",
