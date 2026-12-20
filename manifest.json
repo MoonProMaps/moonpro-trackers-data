@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:41:20.699Z",
+  "generatedAt": "2026-12-20T18:42:04.274Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -356,17 +356,17 @@
     "wiki-pageviews": {
       "title": "Wikipedia pageviews",
       "exportDir": "wiki/pageviews",
-      "rows": 6858,
-      "lastIngestedAt": "2026-12-20T12:44:14.934Z",
+      "rows": 6860,
+      "lastIngestedAt": "2026-12-20T18:42:03.595Z",
       "stale": false,
       "snapshots": [
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 6858
+          "rows": 6860
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 6858
+          "rows": 6860
         }
       ],
       "feed": "wiki/pageviews/feed.xml",
@@ -729,7 +729,7 @@
         "wiki-pageviews"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-20T12:44:14.864Z",
+      "lastSyncAt": "2026-12-20T18:42:03.526Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
@@ -773,7 +773,7 @@
         "pageviews.en.wikipedia.Honeywell.lastDay": "2026-12-19",
         "pageviews.en.wikipedia.IBM.lastDay": "2026-12-19",
         "pageviews.en.wikipedia.Intel.lastDay": "2026-12-19",
-        "pageviews.en.wikipedia.Intuitive_Surgical.lastDay": "2026-12-18",
+        "pageviews.en.wikipedia.Intuitive_Surgical.lastDay": "2026-12-19",
         "pageviews.en.wikipedia.JPMorgan_Chase.lastDay": "2026-12-19",
         "pageviews.en.wikipedia.Johnson_&_Johnson.lastDay": "2026-12-19",
         "pageviews.en.wikipedia.Lockheed_Martin.lastDay": "2026-12-19",
@@ -785,7 +785,7 @@
         "pageviews.en.wikipedia.Meta_Platforms.lastDay": "2026-12-19",
         "pageviews.en.wikipedia.Micron_Technology.lastDay": "2026-12-19",
         "pageviews.en.wikipedia.Microsoft.lastDay": "2026-12-19",
-        "pageviews.en.wikipedia.Moderna.lastDay": "2026-12-18",
+        "pageviews.en.wikipedia.Moderna.lastDay": "2026-12-19",
         "pageviews.en.wikipedia.Morgan_Stanley.lastDay": "2026-12-19",
         "pageviews.en.wikipedia.Netflix.lastDay": "2026-12-19",
         "pageviews.en.wikipedia.Nike,_Inc..lastDay": "2026-12-19",
