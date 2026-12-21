@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:15:21.782Z",
+  "generatedAt": "2026-12-21T23:16:35.839Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -356,17 +356,17 @@
     "wiki-pageviews": {
       "title": "Wikipedia pageviews",
       "exportDir": "wiki/pageviews",
-      "rows": 6865,
-      "lastIngestedAt": "2026-12-21T15:57:27.896Z",
+      "rows": 6867,
+      "lastIngestedAt": "2026-12-21T23:16:35.315Z",
       "stale": false,
       "snapshots": [
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 6865
+          "rows": 6867
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 6865
+          "rows": 6867
         }
       ],
       "feed": "wiki/pageviews/feed.xml",
@@ -729,7 +729,7 @@
         "wiki-pageviews"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-21T15:57:27.895Z",
+      "lastSyncAt": "2026-12-21T23:16:35.313Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
@@ -776,7 +776,7 @@
         "pageviews.en.wikipedia.Intuitive_Surgical.lastDay": "2026-12-20",
         "pageviews.en.wikipedia.JPMorgan_Chase.lastDay": "2026-12-20",
         "pageviews.en.wikipedia.Johnson_&_Johnson.lastDay": "2026-12-20",
-        "pageviews.en.wikipedia.Lockheed_Martin.lastDay": "2026-12-19",
+        "pageviews.en.wikipedia.Lockheed_Martin.lastDay": "2026-12-20",
         "pageviews.en.wikipedia.Mastercard.lastDay": "2026-12-20",
         "pageviews.en.wikipedia.McDonald's.lastDay": "2026-12-20",
         "pageviews.en.wikipedia.Medtronic.lastDay": "2026-12-20",
@@ -789,7 +789,7 @@
         "pageviews.en.wikipedia.Morgan_Stanley.lastDay": "2026-12-20",
         "pageviews.en.wikipedia.Netflix.lastDay": "2026-12-20",
         "pageviews.en.wikipedia.Nike,_Inc..lastDay": "2026-12-20",
-        "pageviews.en.wikipedia.Northrop_Grumman.lastDay": "2026-12-19",
+        "pageviews.en.wikipedia.Northrop_Grumman.lastDay": "2026-12-20",
         "pageviews.en.wikipedia.Nvidia.lastDay": "2026-12-20",
         "pageviews.en.wikipedia.Oracle_Corporation.lastDay": "2026-12-20",
         "pageviews.en.wikipedia.Palantir_Technologies.lastDay": "2026-12-20",
