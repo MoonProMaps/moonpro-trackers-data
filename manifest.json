@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T11:43:26.545Z",
+  "generatedAt": "2026-12-23T11:44:46.559Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
       "title": "Congressional trades",
       "exportDir": "congress/trades",
       "rows": 1773,
-      "lastIngestedAt": "2026-12-23T02:42:46.802Z",
+      "lastIngestedAt": "2026-12-23T11:44:46.177Z",
       "stale": false,
       "snapshots": [
         {
@@ -616,7 +616,7 @@
         "congress-trades"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-23T02:41:18.339Z",
+      "lastSyncAt": "2026-12-23T11:44:41.941Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
