@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:44:02.901Z",
+  "generatedAt": "2026-12-23T02:45:18.547Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -322,7 +322,7 @@
       "title": "FDA drug application events",
       "exportDir": "fda/approvals",
       "rows": 1859,
-      "lastIngestedAt": "2026-12-22T21:40:55.009Z",
+      "lastIngestedAt": "2026-12-23T02:45:17.405Z",
       "stale": false,
       "snapshots": [
         {
@@ -707,7 +707,7 @@
         "fda-approvals"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-22T21:40:55.007Z",
+      "lastSyncAt": "2026-12-23T02:45:17.403Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
