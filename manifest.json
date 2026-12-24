@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:48:10.795Z",
+  "generatedAt": "2026-12-24T00:49:12.463Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -328,7 +328,7 @@
       "title": "Clinical trial registrations",
       "exportDir": "clinical-trials/studies",
       "rows": 64054,
-      "lastIngestedAt": "2026-12-23T19:18:00.372Z",
+      "lastIngestedAt": "2026-12-24T00:49:05.297Z",
       "stale": false,
       "snapshots": [
         {
@@ -723,7 +723,7 @@
         "clinical-trials"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-23T19:18:00.370Z",
+      "lastSyncAt": "2026-12-24T00:49:05.296Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
