@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:49:12.463Z",
+  "generatedAt": "2026-12-24T00:50:10.333Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -889,12 +889,12 @@
         "congress-hearings"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-23T19:18:54.590Z",
+      "lastSyncAt": "2026-12-24T00:50:09.786Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
         "sitemap.2025.lastmod": "2026-12-22T16:12:00.265Z",
-        "sitemap.2026.lastmod": "2026-12-23T14:32:02.021Z"
+        "sitemap.2026.lastmod": "2026-12-23T21:04:10.362Z"
       }
     },
     "federalreserve": {
