@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:32:43.488Z",
+  "generatedAt": "2026-12-25T21:33:51.224Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -384,17 +384,17 @@
     "wiki-pageviews": {
       "title": "Wikipedia pageviews",
       "exportDir": "wiki/pageviews",
-      "rows": 7081,
-      "lastIngestedAt": "2026-12-25T15:59:33.265Z",
+      "rows": 7082,
+      "lastIngestedAt": "2026-12-25T21:33:50.514Z",
       "stale": false,
       "snapshots": [
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 7081
+          "rows": 7082
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 7081
+          "rows": 7082
         }
       ],
       "feed": "wiki/pageviews/feed.xml",
@@ -757,7 +757,7 @@
         "wiki-pageviews"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-25T15:59:33.259Z",
+      "lastSyncAt": "2026-12-25T21:33:50.512Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
@@ -813,7 +813,7 @@
         "pageviews.en.wikipedia.Meta_Platforms.lastDay": "2026-12-24",
         "pageviews.en.wikipedia.Micron_Technology.lastDay": "2026-12-24",
         "pageviews.en.wikipedia.Microsoft.lastDay": "2026-12-24",
-        "pageviews.en.wikipedia.Moderna.lastDay": "2026-12-23",
+        "pageviews.en.wikipedia.Moderna.lastDay": "2026-12-24",
         "pageviews.en.wikipedia.Morgan_Stanley.lastDay": "2026-12-24",
         "pageviews.en.wikipedia.Netflix.lastDay": "2026-12-24",
         "pageviews.en.wikipedia.Nike,_Inc..lastDay": "2026-12-24",
