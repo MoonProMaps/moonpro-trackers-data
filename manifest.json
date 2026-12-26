@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:33:12.818Z",
+  "generatedAt": "2026-12-26T02:33:59.379Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -691,11 +691,11 @@
         "short-volume"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-25T21:32:42.633Z",
+      "lastSyncAt": "2026-12-26T02:33:58.770Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "shortvol.CNMS.lastDay": "2026-12-24"
+        "shortvol.CNMS.lastDay": "2026-12-25"
       }
     },
     "congress-legislators": {
