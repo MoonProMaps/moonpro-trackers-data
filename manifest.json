@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:08:42.650Z",
+  "generatedAt": "2026-12-26T22:09:48.949Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -518,7 +518,7 @@
       "title": "Federal Reserve communications",
       "exportDir": "fed/communications",
       "rows": 2722,
-      "lastIngestedAt": "2026-12-26T17:50:23.171Z",
+      "lastIngestedAt": "2026-12-26T22:09:47.370Z",
       "stale": false,
       "snapshots": [
         {
@@ -902,7 +902,7 @@
         "fed-communications"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-26T17:50:23.169Z",
+      "lastSyncAt": "2026-12-26T22:09:47.368Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {}
