@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:05:27.794Z",
+  "generatedAt": "2026-12-27T17:06:23.582Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -384,17 +384,17 @@
     "wiki-pageviews": {
       "title": "Wikipedia pageviews",
       "exportDir": "wiki/pageviews",
-      "rows": 7118,
-      "lastIngestedAt": "2026-12-27T09:04:38.932Z",
+      "rows": 7119,
+      "lastIngestedAt": "2026-12-27T17:06:22.701Z",
       "stale": false,
       "snapshots": [
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 7118
+          "rows": 7119
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 7118
+          "rows": 7119
         }
       ],
       "feed": "wiki/pageviews/feed.xml",
@@ -757,7 +757,7 @@
         "wiki-pageviews"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-27T09:04:38.930Z",
+      "lastSyncAt": "2026-12-27T17:06:22.699Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
@@ -801,7 +801,7 @@
         "pageviews.en.wikipedia.Honeywell.lastDay": "2026-12-26",
         "pageviews.en.wikipedia.IBM.lastDay": "2026-12-26",
         "pageviews.en.wikipedia.Intel.lastDay": "2026-12-26",
-        "pageviews.en.wikipedia.Intuitive_Surgical.lastDay": "2026-12-25",
+        "pageviews.en.wikipedia.Intuitive_Surgical.lastDay": "2026-12-26",
         "pageviews.en.wikipedia.JPMorgan_Chase.lastDay": "2026-12-26",
         "pageviews.en.wikipedia.Johnson_&_Johnson.lastDay": "2026-12-26",
         "pageviews.en.wikipedia.Lockheed_Martin.lastDay": "2026-12-26",
