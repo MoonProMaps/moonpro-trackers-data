@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:45:27.291Z",
+  "generatedAt": "2026-12-29T12:52:41.814Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -59,9 +59,9 @@
     "insider-transactions": {
       "title": "Insider transactions",
       "exportDir": "insider/transactions",
-      "rows": 131960,
-      "lastIngestedAt": "2026-12-24T09:01:50.963Z",
-      "stale": true,
+      "rows": 133126,
+      "lastIngestedAt": "2026-12-29T12:50:54.575Z",
+      "stale": false,
       "snapshots": [
         {
           "file": "snapshot-2006.json.gz",
@@ -117,7 +117,7 @@
         },
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 131274
+          "rows": 132440
         },
         {
           "file": "snapshot-2027.json.gz",
@@ -125,7 +125,7 @@
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 131960
+          "rows": 133126
         }
       ],
       "feed": "insider/transactions/feed.xml",
@@ -624,11 +624,11 @@
         "thirteenf-holdings"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-29T03:03:45.746Z",
+      "lastSyncAt": "2026-12-29T12:49:08.977Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "daily-index.lastCompletedDay": "2026-12-25"
+        "daily-index.lastCompletedDay": "2026-12-28"
       }
     },
     "edgar-bulk": {
