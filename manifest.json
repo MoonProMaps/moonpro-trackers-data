@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:14:47.413Z",
+  "generatedAt": "2026-12-29T13:17:11.710Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -407,7 +407,7 @@
       "title": "Federal legislation",
       "exportDir": "congress/bills",
       "rows": 21053,
-      "lastIngestedAt": "2026-12-29T03:44:27.565Z",
+      "lastIngestedAt": "2026-12-29T13:15:36.355Z",
       "stale": false,
       "snapshots": [
         {
@@ -416,11 +416,11 @@
         },
         {
           "file": "snapshot-2022.json.gz",
-          "rows": 165
+          "rows": 166
         },
         {
           "file": "snapshot-2023.json.gz",
-          "rows": 340
+          "rows": 341
         },
         {
           "file": "snapshot-2024.json.gz",
@@ -432,7 +432,7 @@
         },
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 9661
+          "rows": 9659
         },
         {
           "file": "snapshot.json.gz",
@@ -857,18 +857,18 @@
         "bills"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-29T03:44:27.562Z",
+      "lastSyncAt": "2026-12-29T13:15:36.354Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
         "billstatus.119.hconres.lastModified": "2026-12-24T08:58:00.000Z",
-        "billstatus.119.hjres.lastModified": "2026-12-29T00:23:00.000Z",
-        "billstatus.119.hr.lastModified": "2026-12-29T00:52:00.000Z",
+        "billstatus.119.hjres.lastModified": "2026-12-29T11:41:00.000Z",
+        "billstatus.119.hr.lastModified": "2026-12-29T13:02:00.000Z",
         "billstatus.119.hres.lastModified": "2026-12-26T12:35:00.000Z",
-        "billstatus.119.s.lastModified": "2026-12-29T00:46:00.000Z",
+        "billstatus.119.s.lastModified": "2026-12-29T13:09:00.000Z",
         "billstatus.119.sconres.lastModified": "2026-12-19T17:31:00.000Z",
         "billstatus.119.sjres.lastModified": "2026-12-24T12:54:00.000Z",
-        "billstatus.119.sres.lastModified": "2026-12-28T16:49:00.000Z"
+        "billstatus.119.sres.lastModified": "2026-12-29T04:45:00.000Z"
       }
     },
     "fec": {
