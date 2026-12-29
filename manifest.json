@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:34:39.856Z",
+  "generatedAt": "2026-12-29T03:07:19.134Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -276,7 +276,7 @@
       "exportDir": "short-volume/daily",
       "rows": 1072272,
       "lastIngestedAt": "2026-12-24T23:13:43.492Z",
-      "stale": false,
+      "stale": true,
       "snapshots": [
         {
           "file": "snapshot-2026.json.gz",
@@ -624,7 +624,7 @@
         "thirteenf-holdings"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-28T19:14:45.790Z",
+      "lastSyncAt": "2026-12-29T03:03:45.746Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
