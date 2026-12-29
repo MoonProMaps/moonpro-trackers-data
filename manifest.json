@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:00:28.566Z",
+  "generatedAt": "2026-12-29T13:01:15.129Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -487,8 +487,8 @@
     "congress-hearings": {
       "title": "Congressional hearing transcripts",
       "exportDir": "congress/hearings",
-      "rows": 1207,
-      "lastIngestedAt": "2026-12-28T19:25:42.325Z",
+      "rows": 1209,
+      "lastIngestedAt": "2026-12-29T13:01:14.536Z",
       "stale": false,
       "snapshots": [
         {
@@ -497,7 +497,7 @@
         },
         {
           "file": "snapshot-2025.json.gz",
-          "rows": 859
+          "rows": 861
         },
         {
           "file": "snapshot-2026.json.gz",
@@ -505,7 +505,7 @@
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 1207
+          "rows": 1209
         }
       ],
       "feed": "congress/hearings/feed.xml",
@@ -889,11 +889,11 @@
         "congress-hearings"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-29T03:23:58.383Z",
+      "lastSyncAt": "2026-12-29T13:01:14.535Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "sitemap.2025.lastmod": "2026-12-28T17:23:00.108Z",
+        "sitemap.2025.lastmod": "2026-12-29T12:01:00.052Z",
         "sitemap.2026.lastmod": "2026-12-28T18:48:00.379Z"
       }
     },
