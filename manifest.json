@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:29:17.423Z",
+  "generatedAt": "2026-12-29T21:30:26.781Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -384,17 +384,17 @@
     "wiki-pageviews": {
       "title": "Wikipedia pageviews",
       "exportDir": "wiki/pageviews",
-      "rows": 7224,
-      "lastIngestedAt": "2026-12-29T12:57:20.248Z",
+      "rows": 7226,
+      "lastIngestedAt": "2026-12-29T21:30:26.020Z",
       "stale": false,
       "snapshots": [
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 7224
+          "rows": 7226
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 7224
+          "rows": 7226
         }
       ],
       "feed": "wiki/pageviews/feed.xml",
@@ -757,7 +757,7 @@
         "wiki-pageviews"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-29T12:57:20.158Z",
+      "lastSyncAt": "2026-12-29T21:30:26.018Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
@@ -771,7 +771,7 @@
         "pageviews.en.wikipedia.Alphabet_Inc..lastDay": "2026-12-28",
         "pageviews.en.wikipedia.Amazon_(company).lastDay": "2026-12-28",
         "pageviews.en.wikipedia.American_Express.lastDay": "2026-12-28",
-        "pageviews.en.wikipedia.Amgen.lastDay": "2026-12-27",
+        "pageviews.en.wikipedia.Amgen.lastDay": "2026-12-28",
         "pageviews.en.wikipedia.Apple_Inc..lastDay": "2026-12-28",
         "pageviews.en.wikipedia.Applied_Materials.lastDay": "2026-12-28",
         "pageviews.en.wikipedia.Bank_of_America.lastDay": "2026-12-28",
@@ -796,7 +796,7 @@
         "pageviews.en.wikipedia.Ford_Motor_Company.lastDay": "2026-12-28",
         "pageviews.en.wikipedia.General_Dynamics.lastDay": "2026-12-28",
         "pageviews.en.wikipedia.General_Motors.lastDay": "2026-12-28",
-        "pageviews.en.wikipedia.Gilead_Sciences.lastDay": "2026-12-27",
+        "pageviews.en.wikipedia.Gilead_Sciences.lastDay": "2026-12-28",
         "pageviews.en.wikipedia.Goldman_Sachs.lastDay": "2026-12-28",
         "pageviews.en.wikipedia.Honeywell.lastDay": "2026-12-28",
         "pageviews.en.wikipedia.IBM.lastDay": "2026-12-28",
