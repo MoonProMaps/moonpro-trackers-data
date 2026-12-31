@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:43:39.540Z",
+  "generatedAt": "2026-12-31T09:39:49.808Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -59,8 +59,8 @@
     "insider-transactions": {
       "title": "Insider transactions",
       "exportDir": "insider/transactions",
-      "rows": 133126,
-      "lastIngestedAt": "2026-12-29T12:50:54.575Z",
+      "rows": 134048,
+      "lastIngestedAt": "2026-12-31T09:37:56.640Z",
       "stale": false,
       "snapshots": [
         {
@@ -81,11 +81,11 @@
         },
         {
           "file": "snapshot-2017.json.gz",
-          "rows": 4
+          "rows": 5
         },
         {
           "file": "snapshot-2018.json.gz",
-          "rows": 7
+          "rows": 8
         },
         {
           "file": "snapshot-2019.json.gz",
@@ -93,31 +93,31 @@
         },
         {
           "file": "snapshot-2020.json.gz",
-          "rows": 8
+          "rows": 11
         },
         {
           "file": "snapshot-2021.json.gz",
-          "rows": 9
+          "rows": 10
         },
         {
           "file": "snapshot-2022.json.gz",
-          "rows": 33
+          "rows": 34
         },
         {
           "file": "snapshot-2023.json.gz",
-          "rows": 64
+          "rows": 65
         },
         {
           "file": "snapshot-2024.json.gz",
-          "rows": 130
+          "rows": 133
         },
         {
           "file": "snapshot-2025.json.gz",
-          "rows": 415
+          "rows": 422
         },
         {
           "file": "snapshot-2026.json.gz",
-          "rows": 132440
+          "rows": 133344
         },
         {
           "file": "snapshot-2027.json.gz",
@@ -125,7 +125,7 @@
         },
         {
           "file": "snapshot.json.gz",
-          "rows": 133126
+          "rows": 134048
         }
       ],
       "feed": "insider/transactions/feed.xml",
@@ -624,11 +624,11 @@
         "thirteenf-holdings"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-31T01:08:47.063Z",
+      "lastSyncAt": "2026-12-31T09:36:43.291Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "daily-index.lastCompletedDay": "2026-12-29"
+        "daily-index.lastCompletedDay": "2026-12-30"
       }
     },
     "edgar-bulk": {
