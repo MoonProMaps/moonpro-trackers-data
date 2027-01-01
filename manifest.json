@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:58:50.814Z",
+  "generatedAt": "2027-01-01T00:04:53.816Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -53,7 +53,7 @@
       "feed": "congress/trades/feed.xml",
       "entityFeeds": {
         "byTicker": 200,
-        "byMember": 48
+        "byMember": 44
       }
     },
     "insider-transactions": {
@@ -151,7 +151,7 @@
       "title": "Government contract awards",
       "exportDir": "contracts/awards",
       "rows": 29466,
-      "lastIngestedAt": "2026-12-31T18:09:05.034Z",
+      "lastIngestedAt": "2027-01-01T00:00:04.299Z",
       "stale": false,
       "snapshots": [
         {
@@ -364,7 +364,7 @@
       ],
       "feed": "fda/approvals/feed.xml",
       "entityFeeds": {
-        "byTicker": 19,
+        "byTicker": 16,
         "byMember": 0
       }
     },
@@ -669,7 +669,7 @@
         "gov-grants"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-31T18:09:05.032Z",
+      "lastSyncAt": "2027-01-01T00:00:04.296Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
