@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:31:22.436Z",
+  "generatedAt": "2027-01-01T07:32:13.890Z",
   "schemaVersion": 2,
   "datasets": {
     "congress-trades": {
@@ -877,11 +877,12 @@
         "fec-contributions"
       ],
       "lastSyncOk": true,
-      "lastSyncAt": "2026-12-31T23:56:15.149Z",
+      "lastSyncAt": "2027-01-01T07:32:12.266Z",
       "lastCanaryStatus": null,
       "lastCanaryAt": null,
       "watermarks": {
-        "fec.2026.lastFetchedAt": "2026-12-31T18:06:30.564Z"
+        "fec.2026.lastFetchedAt": "2026-12-31T18:06:30.564Z",
+        "fec.2028.lastFetchedAt": "2027-01-01T07:32:12.267Z"
       }
     },
     "govinfo-hearings": {
